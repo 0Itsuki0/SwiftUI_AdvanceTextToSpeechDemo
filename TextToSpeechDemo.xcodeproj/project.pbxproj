@@ -6,8 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		98EB51B12E88D04500AC749B /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 98EB51B02E88D04500AC749B /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		98EB51692E865B5D00AC749B /* TextToSpeechDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TextToSpeechDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		98EB51B02E88D04500AC749B /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		98EB51B22E88D75400AC749B /* demo.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = demo.gif; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +38,8 @@
 		98EB51602E865B5D00AC749B = {
 			isa = PBXGroup;
 			children = (
+				98EB51B02E88D04500AC749B /* README.md */,
+				98EB51B22E88D75400AC749B /* demo.gif */,
 				98EB516B2E865B5D00AC749B /* TextToSpeechDemo */,
 				98EB516A2E865B5D00AC749B /* Products */,
 			);
@@ -109,6 +117,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				98EB51B12E88D04500AC749B /* README.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

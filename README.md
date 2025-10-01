@@ -19,7 +19,7 @@ A demo on using `AVSpeechSynthesizer` to perform Text-to-speech.
     - Recording to file. Both the audio before processing and after.
 
 
-For more details, please check out my article: [SwiftUI: Text-To-Speech And Beyond]()
+For more details, please check out my article: [SwiftUI: Text-To-Speech And Beyond](https://medium.com/@itsuki.enjoy/swiftui-text-to-speech-and-beyond-72822395fed3)
 
 ![](./demo.gif)
 
